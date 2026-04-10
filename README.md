@@ -24,3 +24,16 @@ If you have Docker installed, you can build and run the container exactly as it 
 ```bash
 docker build -t financial-forecaster .
 docker run -p 7860:7860 financial-forecaster
+```
+
+### Option 2: Run natively via Uvicorn
+1. Clone the repository.
+2. Install dependencies: 
+   ```bash
+   pip install -r requirements.txt
+   ```
+3. Boot the backend server: 
+   ```bash
+   uvicorn api:app --host 0.0.0.0 --port 8000
+   ```
+4. Open `index.html` in your web browser.
